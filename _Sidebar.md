@@ -6,3 +6,4 @@
 - [sdmRust · survey indices](https://github.com/jimianelli/fisheries-rust/wiki/sdmRust)
 - [RuSSt · Stock Synthesis](https://github.com/jimianelli/fisheries-rust/wiki/RuSSt)
 - [pRUStAM · pollock assessment](https://github.com/jimianelli/fisheries-rust/wiki/pRUStAM)
+- [rustan · Bayesian spatial models](https://github.com/jimianelli/fisheries-rust/wiki/rustan)
